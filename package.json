@@ -1,0 +1,12 @@
+{
+  "name": "deadlock-scenario",
+  "version": "1.0.0",
+  "description": "Practitioner Scenario: Deadlock Detection",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node tests/run-tests.js"
+  },
+  "keywords": ["practitioner", "debugging", "deadlock", "concurrency"],
+  "license": "MIT"
+}
